@@ -108,5 +108,50 @@
       "accountId": "3"
     }
   ],
-  "transfer": []
+  "transfer": [
+    {
+      "accountId": "1",
+      "iban": "GB33BUKB20201555555555",
+      "name": "Jacinto",
+      "amount": "100",
+      "concept": "compra",
+      "notes": "",
+      "transferDate": "Thu Feb 19 2026",
+      "realTransferDate": "",
+      "id": 1
+    },
+    {
+      "accountId": "2",
+      "iban": "GB33BUKB20201555555555",
+      "name": "Jacinto",
+      "amount": "100",
+      "concept": "compra",
+      "notes": "",
+      "transferDate": "Thu Feb 19 2026",
+      "realTransferDate": "",
+      "id": 2
+    },
+    {
+      "accountId": "2",
+      "iban": "GB33BUKB20201555555555",
+      "name": "Jacinto",
+      "amount": "100",
+      "concept": "compra",
+      "notes": "",
+      "transferDate": "Thu Feb 19 2026",
+      "realTransferDate": "",
+      "id": 3
+    },
+    {
+      "accountId": "2",
+      "iban": "GB33BUKB20201555555555",
+      "name": "Jacinto",
+      "amount": "100",
+      "concept": "compra",
+      "notes": "",
+      "transferDate": "Thu Feb 19 2026",
+      "realTransferDate": "",
+      "id": 4
+    }
+  ]
 }

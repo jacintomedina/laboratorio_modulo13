@@ -4,6 +4,7 @@ import {
   LoginPage,
   MovementListPage,
   TransferPage,
+  CreateAccountPage,
 } from "@/pages";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { appRoutes } from "./routes";
@@ -21,6 +22,7 @@ export const Router = () => {
           path={appRoutes.transferFromAccount}
           element={<TransferPage />}
         />
+        <Route path={appRoutes.createAccount} element={<CreateAccountPage />} />
       </Routes>
     </BrowserRouter>
   );

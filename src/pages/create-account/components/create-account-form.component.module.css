@@ -1,0 +1,50 @@
+.main-container {
+  border-bottom: 1px solid var(--secondary_color);
+  padding: 40px 0;
+}
+
+.main-container div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+.main-container label {
+  margin-right: 20px;
+  min-width: 300px;
+  text-align: right;
+}
+
+select {
+  width: 200px;
+  overflow: hidden;
+  display: block;
+  height: 100%;
+  box-shadow: 0px 1em 2em -1.5em rgba(0, 0, 0, 0.5);
+  font-size: 13px;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+select option {
+  font-size: 15px;
+}
+
+.main-container div input {
+  width: 200px;
+}
+
+.button-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.error {
+  color: var(--error_color);
+  margin-top: 0.5rem;
+  margin-left: 1rem;
+}

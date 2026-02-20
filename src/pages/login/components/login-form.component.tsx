@@ -5,7 +5,7 @@ import {
   createEmptyCredentials,
   createEmptyCredentialsFormErrors,
 } from "../login.vm";
-import { validateForm } from "../login.validation";
+import { validateForm } from "../validations/login.validation";
 import classes from "./login-form.component.module.css";
 
 interface Props {

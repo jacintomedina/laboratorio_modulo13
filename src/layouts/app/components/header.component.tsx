@@ -10,7 +10,9 @@ export const HeaderComponent: React.FC = () => {
       <div>
         <img src={logoHeader} className={classes.headerLogo} />
         <div className={classes.usuario}>
-          <p>{userName}</p>
+          <p>
+            Bienvenido <span style={{ fontWeight: 600 }}>{userName}</span>
+          </p>
         </div>
       </div>
     </header>
