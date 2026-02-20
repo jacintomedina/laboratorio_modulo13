@@ -8,12 +8,7 @@ import { useNavigate } from "react-router-dom";
 import { appRoutes } from "@/core/router";
 
 export const CreateAccountPage: React.FC = () => {
-  const [accountList, setAccountList] = React.useState<AccountVM[]>([]);
   const navigate = useNavigate();
-
-  React.useEffect(() => {
-    setAccountList(accountList);
-  }, []);
 
   const handleSaveAccount = (accountInfo: AccountVM) => {
     saveAccount(accountInfo).then((result) => {
